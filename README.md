@@ -41,6 +41,7 @@ On the other side of the screen, I like **data** — analysis, visualization and
 <img src="./assets/tags/figma.svg" alt="Figma" />
 <img src="./assets/tags/python.svg" alt="Python" />
 <img src="./assets/tags/dbt.svg" alt="dbt" />
+<img src="./assets/tags/sql.svg" alt="SQL" />
 <img src="./assets/tags/react.svg" alt="React" />
 <img src="./assets/tags/typescript.svg" alt="TypeScript" />
 
