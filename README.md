@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:100D0D,25:251715,55:672820,80:43251F,100:100D0D&text=maf%C3%AA%20colombo&fontColor=E3C7A5&fontSize=56&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%C2%B7%20BRAZIL&descSize=12&descColor=C18B6D&descAlignY=65&animation=fadeIn" width="100%" alt="mafê colombo — software engineer · brazil" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=15&duration=3200&pause=1000&color=C18B6D&center=true&vCenter=true&width=460&height=32&lines=crafting+pixels+%26+collecting+bugs;an+internet+stranger+from+the+undergrowth;listening+to+music+too+loud" alt="crafting pixels & collecting bugs" />
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=15&duration=3200&pause=1000&color=C18B6D&center=true&vCenter=true&width=380&height=32&lines=crafting+pixels+%26+collecting+bugs;an+internet+stranger+from+the+undergrowth;listening+to+music+too+loud" alt="crafting pixels & collecting bugs" />
 
 <sub>🍄 &nbsp;†&nbsp; 🎃 &nbsp;☾&nbsp; 🍂</sub>
 
@@ -14,7 +14,7 @@
 
 <table align="right">
 <tr><td align="center">
-<img width="200" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg/500px-Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg" alt="Vintage botanical illustration of Amanita muscaria" />
+<img width="140" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg/500px-Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg" alt="Vintage botanical illustration of Amanita muscaria" />
 <br>
 <sub>FIG. 01 — AMANITA MUSCARIA<br>MEDICAL BOTANY, 1836</sub>
 </td></tr>
@@ -30,7 +30,7 @@ On the other side of the screen, I like **data** — analysis, visualization and
 
 <br clear="right" />
 
-<p align="center"><sub>⋆ ─────── 🍄 ─────── † ─────── 🎃 ─────── ⋆</sub></p>
+<p align="center"><sub>⋆ ─── 🍄 ─── † ─── 🎃 ─── ⋆</sub></p>
 
 ### 🕸️ 02 / my little toolbox
 
@@ -52,7 +52,7 @@ On the other side of the screen, I like **data** — analysis, visualization and
 
 </div>
 
-<p align="center"><sub>⋆ ─────── 🎃 ─────── ☾ ─────── 🍂 ─────── ⋆</sub></p>
+<p align="center"><sub>⋆ ─── 🎃 ─── ☾ ─── 🍂 ─── ⋆</sub></p>
 
 ### 🎃 03 / after dark
 
