@@ -12,13 +12,7 @@
 
 <br>
 
-<table align="right">
-<tr><td align="center">
-<img width="140" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg/500px-Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg" alt="Vintage botanical illustration of Amanita muscaria" />
-<br>
-<sub>FIG. 01 — AMANITA MUSCARIA<br>MEDICAL BOTANY, 1836</sub>
-</td></tr>
-</table>
+<img align="right" width="150" hspace="20" vspace="6" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg/500px-Illustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_6.jpg" alt="FIG. 01 — Amanita muscaria, Medical Botany, 1836" title="FIG. 01 — AMANITA MUSCARIA · MEDICAL BOTANY, 1836" />
 
 ### 🍄 01 / a little introduction
 
