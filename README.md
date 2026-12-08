@@ -36,19 +36,19 @@ On the other side of the screen, I like **data** — analysis, visualization and
 
 <div align="center">
 
-<img src="./assets/badges/uiux.svg" alt="UI/UX Design" />
-<img src="./assets/badges/figma.svg" alt="Figma" />
-<img src="./assets/badges/python.svg" alt="Python" />
-<img src="./assets/badges/dbt.svg" alt="dbt" />
-<img src="./assets/badges/react.svg" alt="React" />
-<img src="./assets/badges/typescript.svg" alt="TypeScript" />
+<img src="./assets/tags/uiux.svg" alt="UI/UX Design" />
+<img src="./assets/tags/figma.svg" alt="Figma" />
+<img src="./assets/tags/python.svg" alt="Python" />
+<img src="./assets/tags/dbt.svg" alt="dbt" />
+<img src="./assets/tags/react.svg" alt="React" />
+<img src="./assets/tags/typescript.svg" alt="TypeScript" />
 
 <sub>— growing in the dark —</sub>
 
-<img src="./assets/badges/prototyping.svg" alt="Prototyping" />
-<img src="./assets/badges/databases.svg" alt="Databases" />
-<img src="./assets/badges/data-analysis.svg" alt="Data Analysis" />
-<img src="./assets/badges/data-engineering.svg" alt="Data Engineering" />
+<img src="./assets/tags/prototyping.svg" alt="Prototyping" />
+<img src="./assets/tags/databases.svg" alt="Databases" />
+<img src="./assets/tags/data-analysis.svg" alt="Data Analysis" />
+<img src="./assets/tags/data-engineering.svg" alt="Data Engineering" />
 
 </div>
 
@@ -58,16 +58,16 @@ On the other side of the screen, I like **data** — analysis, visualization and
 
 <div align="center">
 
-<img src="./assets/badges/illustration.svg" alt="2D Illustration" />
-<img src="./assets/badges/mushrooms.svg" alt="Mushrooms & Pumpkins" />
+<img src="./assets/tags/illustration.svg" alt="2D Illustration" />
+<img src="./assets/tags/mushrooms.svg" alt="Mushrooms & Pumpkins" />
 
 <br>
 
 <sub><b>SOUNDTRACK FOR THE END OF THE WORLD</b></sub>
 
-<img src="./assets/badges/post-hardcore.svg" alt="Post-hardcore" />
-<img src="./assets/badges/korean-rock.svg" alt="Korean rock" />
-<img src="./assets/badges/emo.svg" alt="Emo" />
+<img src="./assets/tags/post-hardcore.svg" alt="Post-hardcore" />
+<img src="./assets/tags/korean-rock.svg" alt="Korean rock" />
+<img src="./assets/tags/emo.svg" alt="Emo" />
 
 <br><br>
 
