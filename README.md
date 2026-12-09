@@ -86,18 +86,9 @@ I'm also drawn to **data**, from analysis and visualization to the engineering t
 
 <div align="center">
 
-<img src="./assets/tags/illustration.svg" alt="2D Illustration" />
-<img src="./assets/tags/mushrooms.svg" alt="Mushrooms & Pumpkins" />
+<img src="./assets/tags/now-playing.svg" width="560" alt="Now playing: Yeah Boy and Doll Face by Pierce the Veil. On repeat: post-hardcore, Korean rock, emo. Off-screen: 2D illustration, mushrooms and pumpkins." />
 
-<sub>ON REPEAT, AT A SLIGHTLY IRRESPONSIBLE VOLUME</sub>
-
-<img src="./assets/tags/post-hardcore.svg" alt="Post-hardcore" />
-<img src="./assets/tags/korean-rock.svg" alt="Korean rock" />
-<img src="./assets/tags/emo.svg" alt="Emo" />
-
-<br><br>
-
-*collecting small obsessions, one at a time.*
+<sub><i>collecting small obsessions, one at a time.</i></sub>
 
 </div>
 
@@ -109,8 +100,6 @@ I'm also drawn to **data**, from analysis and visualization to the engineering t
 
 <a href="https://www.linkedin.com/in/maria-fernanda-colombo-533436276/"><img src="./assets/tags/linkedin.svg" alt="LinkedIn" /></a>
 <a href="mailto:fernandacolombo03@gmail.com"><img src="./assets/tags/email.svg" alt="Email" /></a>
-
-<sub>fernandacolombo03@gmail.com</sub>
 
 <br>
 

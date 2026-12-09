@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 224" width="560" height="224" role="img" aria-label="Now playing: Yeah Boy and Doll Face by Pierce the Veil">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171110"/><stop offset="1" stop-color="#100D0D"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="222" rx="14" fill="url(#bg)" stroke="#43251F" stroke-width="2"/>
+
+  <!-- vinyl -->
+  <g>
+    <circle cx="105" cy="112" r="82" fill="#0b0909"/>
+    <g><circle cx="105" cy="112" r="38" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="43" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="48" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="53" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="58" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="63" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="68" fill="none" stroke="#2a1b18" stroke-width="1"/><circle cx="105" cy="112" r="73" fill="none" stroke="#2a1b18" stroke-width="1"/>
+      <circle cx="105" cy="112" r="30" fill="#672820"/>
+      <path d="M 75 112 A 30 30 0 0 1 135 112 Z" fill="#873D30" opacity="0.55"/>
+      <circle cx="91" cy="102" r="4.2" fill="#F3E6D3"/><circle cx="115" cy="96" r="3.2" fill="#F3E6D3"/><circle cx="121" cy="116" r="4.6" fill="#F3E6D3"/><circle cx="99" cy="126" r="3.4" fill="#F3E6D3"/><circle cx="85" cy="120" r="2.6" fill="#F3E6D3"/><circle cx="107" cy="110" r="2.4" fill="#F3E6D3"/><circle cx="127" cy="106" r="2.2" fill="#F3E6D3"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 105 112" to="360 105 112" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="105" cy="112" r="4" fill="#100D0D"/>
+    <path d="M 35 78 A 78 78 0 0 1 75 40" fill="none" stroke="url(#shine)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- tonearm -->
+  <g stroke="#C18B6D" stroke-linecap="round" fill="none">
+    <line x1="205" y1="22" x2="158" y2="84" stroke-width="3"/>
+    <circle cx="208" cy="20" r="7" fill="#251715" stroke-width="2"/>
+    <rect x="148" y="82" width="14" height="8" rx="2" fill="#C18B6D" stroke="none" transform="rotate(-38 155 86)"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="'Courier New', Courier, monospace">
+    <text x="228" y="46" font-size="11" letter-spacing="3" fill="#C18B6D">♪ NOW PLAYING</text>
+    <text x="228" y="76" font-size="21" font-weight="bold" fill="#E3C7A5">Yeah Boy and Doll Face</text>
+    <text x="228" y="98" font-size="13" fill="#C18B6D">Pierce the Veil</text>
+  </g>
+
+  <rect x="470" y="46" width="8" height="6" rx="1.5" fill="#B76A48"><animate attributeName="height" values="6;26;14;20;6" dur="0.70s" repeatCount="indefinite"/><animate attributeName="y" values="46.0;26.0;38.0;32.0;46.0" dur="0.70s" repeatCount="indefinite"/></rect><rect x="483" y="43" width="8" height="9" rx="1.5" fill="#B76A48"><animate attributeName="height" values="9;34;17;28;9" dur="0.83s" repeatCount="indefinite"/><animate attributeName="y" values="43.0;18.0;35.0;24.0;43.0" dur="0.83s" repeatCount="indefinite"/></rect><rect x="496" y="40" width="8" height="12" rx="1.5" fill="#B76A48"><animate attributeName="height" values="12;42;20;36;12" dur="0.96s" repeatCount="indefinite"/><animate attributeName="y" values="40.0;10.0;32.0;16.0;40.0" dur="0.96s" repeatCount="indefinite"/></rect><rect x="509" y="46" width="8" height="6" rx="1.5" fill="#B76A48"><animate attributeName="height" values="6;30;14;24;6" dur="1.09s" repeatCount="indefinite"/><animate attributeName="y" values="46.0;22.0;38.0;28.0;46.0" dur="1.09s" repeatCount="indefinite"/></rect><rect x="522" y="43" width="8" height="9" rx="1.5" fill="#B76A48"><animate attributeName="height" values="9;38;17;32;9" dur="0.72s" repeatCount="indefinite"/><animate attributeName="y" values="43.0;14.0;35.0;20.0;43.0" dur="0.72s" repeatCount="indefinite"/></rect><rect x="535" y="40" width="8" height="12" rx="1.5" fill="#B76A48"><animate attributeName="height" values="12;26;20;20;12" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="40.0;26.0;32.0;32.0;40.0" dur="0.85s" repeatCount="indefinite"/></rect>
+
+  <!-- progress -->
+  <rect x="228" y="116" width="300" height="3" rx="1.5" fill="#2a1b18"/>
+  <rect x="228" y="116" width="0" height="3" rx="1.5" fill="#B76A48">
+    <animate attributeName="width" values="0;300" dur="30s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="228" cy="117.5" r="4" fill="#E3C7A5">
+    <animate attributeName="cx" values="228;528" dur="30s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- tags -->
+  <g font-family="'Courier New', Courier, monospace" font-size="11">
+    <text x="228" y="150" letter-spacing="2" fill="#873D30">ON REPEAT</text>
+    <text x="228" y="167" fill="#E3C7A5">post-hardcore · korean rock · emo</text>
+    <text x="228" y="188" letter-spacing="2" fill="#873D30">OFF-SCREEN</text>
+    <text x="228" y="205" fill="#E3C7A5" dy="-1">2D illustration · mushrooms &amp; pumpkins</text>
+  </g>
+</svg>
